@@ -1,0 +1,6 @@
+{
+  "name": "StriveNest Technologies ERP",
+  "description": "Enterprise Resource Planning system featuring Super Admin, Sub Admin, and Employee portals with role-based access control, analytics, GST invoices, payroll, attendance, and project management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
