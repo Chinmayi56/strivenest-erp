@@ -7,7 +7,7 @@ import { ThemeProvider, useTheme, ThemeMode } from './ThemeContext';
 interface AuthContextType {
   user: User | null;
   token: string | null;
-  portalRole: UserRole | null;
+  portalRole: UserRole ;
   isAuthenticated: boolean;
   isLoading: boolean;
   isDarkMode: boolean;
@@ -49,9 +49,9 @@ const AuthInnerProvider: React.FC<{ children: React.ReactNode }> = ({ children }
     return localStorage.getItem('strivenest_token') || 'strivenest-jwt-default-token';
   });
 
-  const [portalRole, setPortalRole] = useState<UserRole | null>(() => {
-    return (localStorage.getItem('strivenest_portal_role') as UserRole) || 'SUPER_ADMIN';
-  });
+  const [portalRole, setPortalRole] = useState<UserRole>(() => {
+  return (localStorage.getItem('strivenest_portal_role') as UserRole) || 'SUPER_ADMIN';
+});
 
   const [themePreset, setThemePresetState] = useState<TenantSettings['themePreset']>('BLUE_CORPORATE');
 

@@ -140,7 +140,7 @@ export const CompanyBrand = Logo;
 
 interface SidebarBrandProps {
   isCollapsed?: boolean;
-  portalRole?: 'SUPER_ADMIN' | 'SUB_ADMIN' | 'EMPLOYEE' | string;
+  portalRole?: 'SUPER_ADMIN' | 'SUB_ADMIN' | 'EMPLOYEE' | null;
   className?: string;
 }
 
